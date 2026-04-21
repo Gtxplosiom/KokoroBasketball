@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://cxjusg051dmbm"]
+
+[ext_resource type="PackedScene" uid="uid://b1k53hl4te18x" path="res://Scenes/Controllers/interaction_controller.tscn" id="2_cvnsp"]
+[ext_resource type="Script" uid="uid://bwy0655p53848" path="res://Scripts/Player.cs" id="2_onrkg"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_f60y1"]
+radius = 0.31347656
+height = 1.6925049
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_cvnsp"]
+height = 1.7008057
+radius = 0.9970703
+
+[node name="Player" type="CharacterBody3D" unique_id=806355902]
+script = ExtResource("2_onrkg")
+
+[node name="PlayerCollider" type="CollisionShape3D" parent="." unique_id=2061426863]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.036071777, 0)
+shape = SubResource("CapsuleShape3D_f60y1")
+
+[node name="Placeholder" type="CSGCylinder3D" parent="." unique_id=293237543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03375244, 0)
+radius = 0.3
+height = 1.7
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=444808479]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.50649303, 0)
+
+[node name="CameraSpringArm" type="SpringArm3D" parent="CameraPivot" unique_id=635080715]
+transform = Transform3D(1, 0, 0, 0, 0.9183635, 0.39573786, 0, -0.39573786, 0.9183635, 0, 0, 0)
+spring_length = 5.0
+
+[node name="PlayerCamera" type="Camera3D" parent="CameraPivot/CameraSpringArm" unique_id=1748899813]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 0.9754923, -0.22003348, 0, 0.22003348, 0.9754923, 0, 0.029948086, 3.1272418)
+fov = 73.70437
+
+[node name="InteractionController" parent="." unique_id=84012769 instance=ExtResource("2_cvnsp")]
+unique_name_in_owner = true
+
+[node name="PlayerHand" type="Marker3D" parent="." unique_id=2141656336]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6041548, -0.0017345548, -0.24033833)
+
+[node name="PlayerInitialShot" type="Marker3D" parent="." unique_id=538283047]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.38606453, 0.9083385, -1.2263126)
+
+[node name="PlayerVicinity" type="Area3D" parent="." unique_id=868189116]
+unique_name_in_owner = true
+
+[node name="VicinityColllider" type="CollisionShape3D" parent="PlayerVicinity" unique_id=288125898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03265381, 0)
+shape = SubResource("CylinderShape3D_cvnsp")
