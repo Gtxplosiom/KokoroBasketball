@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b4ha368jshc77"]
 
 [ext_resource type="PackedScene" uid="uid://cxjusg051dmbm" path="res://Scenes/player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://dijvunsxl0biy" path="res://Scenes/basketball_court.tscn" id="2_8gbba"]
 [ext_resource type="PackedScene" uid="uid://kw3fsdb1sdyt" path="res://Scenes/basketball.tscn" id="2_bo1nx"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
@@ -26,87 +27,9 @@ transform = Transform3D(0.8280602, 0.3758674, -0.4159807, 0, 0.74197584, 0.67042
 shadow_enabled = true
 
 [node name="Basketball" parent="." unique_id=2075929102 instance=ExtResource("2_bo1nx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5164845, 2.4810963)
+
+[node name="BasketballCourt" parent="." unique_id=1578937301 instance=ExtResource("2_8gbba")]
 
 [node name="Player" parent="." unique_id=806355902 instance=ExtResource("1_ig7tw")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0171785, 2.015666)
-
-[node name="BasketballCourt" type="CSGCombiner3D" parent="." unique_id=389262433]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
-use_collision = true
-
-[node name="Floor" type="CSGBox3D" parent="BasketballCourt" unique_id=885840390]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
-use_collision = true
-size = Vector3(15.24, 0.1, 28.65)
-
-[node name="Hoop1" type="CSGCombiner3D" parent="BasketballCourt" unique_id=1831994434]
-use_collision = true
-
-[node name="Rim1" type="CSGTorus3D" parent="BasketballCourt/Hoop1" unique_id=1505224360]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1, -13.1)
-inner_radius = 0.229
-outer_radius = 0.245
-sides = 32
-
-[node name="RimExtension1" type="CSGBox3D" parent="BasketballCourt/Hoop1" unique_id=2049134986]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.082, -13.387)
-size = Vector3(0.1, 0.05, 0.1)
-
-[node name="Backboard1" type="CSGBox3D" parent="BasketballCourt/Hoop1" unique_id=1389190159]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.483, -13.487)
-size = Vector3(1.83, 1.07, 0.1)
-
-[node name="HoopStandExtension1" type="CSGCylinder3D" parent="BasketballCourt/Hoop1" unique_id=2108852051]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 3.0493186, -14.2867985)
-radius = 0.05
-height = 1.5
-
-[node name="HoopStandBrace1" type="CSGCylinder3D" parent="BasketballCourt/Hoop1" unique_id=1273369552]
-transform = Transform3D(1, -2.5605537e-08, 6.181724e-08, -6.181724e-08, -0.70710677, 0.70710677, 2.5605537e-08, -0.70710677, -0.70710677, 0, 2.5182405, -14.47598)
-radius = 0.05
-height = 1.5
-
-[node name="HoopStand1" type="CSGCylinder3D" parent="BasketballCourt/Hoop1" unique_id=192410034]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.576, -15)
-radius = 0.1
-height = 3.05
-
-[node name="HoopBase1" type="CSGBox3D" parent="BasketballCourt/Hoop1" unique_id=356094287]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -14.825)
-size = Vector3(1, 0.1, 1)
-
-[node name="Hoop2" type="CSGCombiner3D" parent="BasketballCourt" unique_id=641368957]
-use_collision = true
-
-[node name="Rim2" type="CSGTorus3D" parent="BasketballCourt/Hoop2" unique_id=930171520]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1, 13.1)
-inner_radius = 0.229
-outer_radius = 0.245
-sides = 32
-
-[node name="RimExtension2" type="CSGBox3D" parent="BasketballCourt/Hoop2" unique_id=710734360]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.082, 13.38669)
-size = Vector3(0.1, 0.05, 0.1)
-
-[node name="Backboard2" type="CSGBox3D" parent="BasketballCourt/Hoop2" unique_id=467276128]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00033152103, 3.483, 13.4866905)
-size = Vector3(1.83, 1.07, 0.1)
-
-[node name="HoopStandExtension2" type="CSGCylinder3D" parent="BasketballCourt/Hoop2" unique_id=1648866961]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 3.049, 14.287)
-radius = 0.05
-height = 1.5
-
-[node name="HoopStandBrace2" type="CSGCylinder3D" parent="BasketballCourt/Hoop2" unique_id=1258022]
-transform = Transform3D(1.0000001, 0, 0, 0, 0.70710665, 0.7071067, 0, -0.70710665, 0.7071067, 0, 2.518, 14.476)
-radius = 0.05
-height = 1.5
-
-[node name="HoopStand2" type="CSGCylinder3D" parent="BasketballCourt/Hoop2" unique_id=956147548]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.576, 15)
-radius = 0.1
-height = 3.05
-
-[node name="HoopBase2" type="CSGBox3D" parent="BasketballCourt/Hoop2" unique_id=372133778]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 14.824677)
-size = Vector3(1, 0.1, 1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6266575, 0.8162457, 4.439724)

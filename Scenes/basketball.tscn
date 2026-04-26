@@ -1,20 +1,17 @@
 [gd_scene format=3 uid="uid://kw3fsdb1sdyt"]
 
 [ext_resource type="PackedScene" uid="uid://bts7yqqsky8ag" path="res://Assets/Objects/basketball_model/basketball.glb" id="1_512qa"]
-[ext_resource type="PackedScene" uid="uid://bb3tavoniyyxe" path="res://Scenes/interaction_component.tscn" id="2_58ciw"]
+[ext_resource type="Script" uid="uid://c8v3wt5lb6s6a" path="res://Scripts/Basketball.cs" id="2_58ciw"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_1lau6"]
 radius = 0.12021927
 
 [node name="Basketball" unique_id=2075929102 instance=ExtResource("1_512qa")]
 mass = 0.623
+script = ExtResource("2_58ciw")
 
 [node name="basketball" parent="basketball_grp" parent_id_path=PackedInt32Array(95156369) index="0" unique_id=1810037344]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." index="1" unique_id=1955595363]
 shape = SubResource("SphereShape3D_1lau6")
-
-[node name="InteractionComponent" parent="." index="2" unique_id=375720115 node_paths=PackedStringArray("objectRef") instance=ExtResource("2_58ciw")]
-unique_name_in_owner = true
-objectRef = NodePath("..")

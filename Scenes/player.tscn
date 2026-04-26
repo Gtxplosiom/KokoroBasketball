@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://cxjusg051dmbm"]
 
-[ext_resource type="PackedScene" uid="uid://b1k53hl4te18x" path="res://Scenes/Controllers/interaction_controller.tscn" id="2_cvnsp"]
-[ext_resource type="Script" uid="uid://bwy0655p53848" path="res://Scripts/Player.cs" id="2_onrkg"]
+[ext_resource type="Script" uid="uid://sferrx6ms0l0" path="res://Scripts/Player.cs" id="2_onrkg"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_f60y1"]
 radius = 0.31347656
@@ -36,9 +35,6 @@ spring_length = 5.0
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 0.9754923, -0.22003348, 0, 0.22003348, 0.9754923, 0, 0.029948086, 3.1272418)
 fov = 73.70437
-
-[node name="InteractionController" parent="." unique_id=84012769 instance=ExtResource("2_cvnsp")]
-unique_name_in_owner = true
 
 [node name="PlayerHand" type="Marker3D" parent="." unique_id=2141656336]
 unique_name_in_owner = true

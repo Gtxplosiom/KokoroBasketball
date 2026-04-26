@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://dijvunsxl0biy"]
+
+[node name="BasketballCourt" type="Node3D" unique_id=1578937301]
+
+[node name="Floor" type="CSGBox3D" parent="." unique_id=454497630]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, -0.05, 0)
+use_collision = true
+size = Vector3(15.24, 0.1, 28.65)
+
+[node name="Hoop1" type="CSGCombiner3D" parent="." unique_id=1535309034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
+use_collision = true
+
+[node name="Rim1" type="CSGTorus3D" parent="Hoop1" unique_id=1294378627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1, -13.1)
+inner_radius = 0.229
+outer_radius = 0.245
+sides = 32
+
+[node name="RimExtension1" type="CSGBox3D" parent="Hoop1" unique_id=448803098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.082, -13.387)
+size = Vector3(0.1, 0.05, 0.1)
+
+[node name="Backboard1" type="CSGBox3D" parent="Hoop1" unique_id=250493172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.483, -13.487)
+size = Vector3(1.83, 1.07, 0.1)
+
+[node name="HoopStandExtension1" type="CSGCylinder3D" parent="Hoop1" unique_id=1907686039]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 3.0493186, -14.2867985)
+radius = 0.05
+height = 1.5
+
+[node name="HoopStandBrace1" type="CSGCylinder3D" parent="Hoop1" unique_id=608245121]
+transform = Transform3D(1, -2.5605537e-08, 6.181724e-08, -6.181724e-08, -0.70710677, 0.70710677, 2.5605537e-08, -0.70710677, -0.70710677, 0, 2.5182405, -14.47598)
+radius = 0.05
+height = 1.5
+
+[node name="HoopStand1" type="CSGCylinder3D" parent="Hoop1" unique_id=1106184028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.576, -15)
+radius = 0.1
+height = 3.05
+
+[node name="HoopBase1" type="CSGBox3D" parent="Hoop1" unique_id=2039440653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -14.825)
+size = Vector3(1, 0.1, 1)
+
+[node name="Hoop2" type="CSGCombiner3D" parent="." unique_id=1216001814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
+use_collision = true
+
+[node name="Rim2" type="CSGTorus3D" parent="Hoop2" unique_id=1383532596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1, 13.1)
+inner_radius = 0.229
+outer_radius = 0.245
+sides = 32
+
+[node name="RimExtension2" type="CSGBox3D" parent="Hoop2" unique_id=2001523406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.082, 13.38669)
+size = Vector3(0.1, 0.05, 0.1)
+
+[node name="Backboard2" type="CSGBox3D" parent="Hoop2" unique_id=1378206299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00033152103, 3.483, 13.4866905)
+size = Vector3(1.83, 1.07, 0.1)
+
+[node name="HoopStandExtension2" type="CSGCylinder3D" parent="Hoop2" unique_id=564476351]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 3.049, 14.287)
+radius = 0.05
+height = 1.5
+
+[node name="HoopStandBrace2" type="CSGCylinder3D" parent="Hoop2" unique_id=321844010]
+transform = Transform3D(1.0000001, 0, 0, 0, 0.70710665, 0.7071067, 0, -0.70710665, 0.7071067, 0, 2.518, 14.476)
+radius = 0.05
+height = 1.5
+
+[node name="HoopStand2" type="CSGCylinder3D" parent="Hoop2" unique_id=1057649364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.576, 15)
+radius = 0.1
+height = 3.05
+
+[node name="HoopBase2" type="CSGBox3D" parent="Hoop2" unique_id=2042659849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 14.824677)
+size = Vector3(1, 0.1, 1)

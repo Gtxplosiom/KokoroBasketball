@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://b1k53hl4te18x"]
-
-[ext_resource type="Script" uid="uid://cxhxehnjit45e" path="res://Scripts/InteractionController.cs" id="1_kb6og"]
-
-[node name="InteractionController" type="Node" unique_id=84012769]
-script = ExtResource("1_kb6og")

@@ -8,8 +8,18 @@ public partial class Player : CharacterBody3D
 
 	[Export] public float cameraSensitivity = 0.002f;
     [Export] public float JoySensitivity = 0.1f;
+	[Export] public RigidBody3D basketball;
+
+	private Area3D _playerVicinity;
 
     private float cameraPitch = 0f;
+
+    public override void _Ready()
+    {
+		_playerVicinity = GetNode<Area3D>("%PlayerVicinity");
+		_playerVicinity.BodyEntered += OnBodyEntered;
+		_playerVicinity.BodyExited += OnBodyExit;
+    }
 
     public override void _Input(InputEvent @event)
     {
@@ -83,5 +93,15 @@ public partial class Player : CharacterBody3D
 
 		Velocity = velocity;
 		MoveAndSlide();
+	}
+
+	private void OnBodyEntered(Node3D body)
+	{
+		GD.Print(body, " in vicinity");
+	}
+
+	private void OnBodyExit(Node3D body)
+	{
+		GD.Print(body, " is now out of reach");
 	}
 }
